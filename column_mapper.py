@@ -1,0 +1,52 @@
+# ============================================================
+# MONDAY.COM COLUMN MAPPING
+# ============================================================
+
+DEALS_COLUMN_MAP = {
+    "owner_code": "color_mm5njem2",
+    "client_code": "dropdown_mm5nwy6r",
+    "deal_status": "color_mm5nxthx",
+    "close_date": "date_mm5nz0gh",
+    "closure_probability": "color_mm5nyatt",
+    "deal_value": "numeric_mm5nxcf3",
+    "tentative_close_date": "date_mm5n1nfj",
+    "deal_stage": "color_mm5n3jn4",
+    "product_deal": "color_mm5ngv1t",
+    "sector": "color_mm5nqake",
+    "created_date": "date_mm5nyg8c",
+}
+
+WORK_ORDERS_COLUMN_MAP = {
+    "customer_code": "dropdown_mm5n4rjx",
+    "serial_number": "dropdown_mm5n4an6",
+    "nature_of_work": "color_mm5nrh5",
+    "last_executed_month": "color_mm5ngwn7",
+    "execution_status": "color_mm5nxgt8",
+    "data_delivery_date": "date_mm5nm88q",
+    "po_date": "date_mm5nw4pq",
+    "document_type": "color_mm5n98dm",
+    "probable_start_date": "date_mm5n6qwk",
+    "probable_end_date": "date_mm5nm9ym",
+    "personnel_code": "color_mm5nvcsq",
+    "sector": "color_mm5n7caf",
+    "type_of_work": "color_mm5nsna2",
+    "software_platform": "color_mm5ndyya",
+    "last_invoice_date": "date_mm5n1exr",
+    "latest_invoice_number": "dropdown_mm5nbqrx",
+    "amount_excl_gst": "numeric_mm5nn3c8",
+    "amount_incl_gst": "numeric_mm5nqaae",
+    "billed_value_excl_gst": "numeric_mm5nwv6f",
+    "billed_value_incl_gst": "numeric_mm5netjz",
+    "collected_amount": "numeric_mm5nfjqx",
+    "amount_to_be_billed_excl_gst": "numeric_mm5nba6a",
+    "amount_to_be_billed_incl_gst": "numeric_mm5n4dt2",
+    "amount_receivable": "numeric_mm5n5rwq",
+    "ar_priority": "color_mm5nbj3g",
+    "invoice_status": "color_mm5n7avb",
+    "expected_billing_month": "color_mm5n43sz",
+    "actual_billing_month": "text_mm5ny71m",
+    "actual_collection_month": "text_mm5nj5e2",
+    "wo_status": "color_mm5n7twv",
+    "collection_status": "text_mm5n4bp2",
+    "collection_date": "color_mm5n86vv",
+}
